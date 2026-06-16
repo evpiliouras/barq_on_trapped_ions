@@ -1,0 +1,111 @@
+{
+    "type": "pygsti.protocols.estimate.Estimate",
+    "auxfile_types": {
+        "parent": "reset",
+        "models": "dict:serialized-object",
+        "confidence_region_factories": "fancykeydict:serialized-object",
+        "protocol": "dir-serialized-object",
+        "profiler": "reset",
+        "_final_mdc_store": "reset",
+        "_final_objfn_cache": "dir-serialized-object",
+        "final_objfn_builder": "serialized-object",
+        "_final_objfn": "reset",
+        "_gaugeopt_suite": "serialized-object",
+        "_per_iter_mdc_store": "reset"
+    },
+    "circuit_weights": null,
+    "extra_parameters": {
+        "wildcard1d_unmodeled_error": {
+            "stdgaugeopt": {
+                "module": "pygsti.objectivefns.wildcardbudget",
+                "class": "PrimitiveOpsSingleScaleWildcardBudget",
+                "version": 0,
+                "wildcard_vector": [
+                    0.05078125
+                ],
+                "primitive_op_labels": [
+                    "Gxpi2:0",
+                    "Gypi2:0",
+                    "Gzpi2:0",
+                    "SPAM"
+                ],
+                "idle_name": null,
+                "reference_values": [
+                    0.020987278444324898,
+                    0.0207796207477866,
+                    0.0030159640876852275,
+                    0.04328332892308279
+                ],
+                "reference_name": "diamond distance"
+            }
+        },
+        "wildcard1d_unmodeled_active_constraints": null,
+        "unmodeled_error": {
+            "stdgaugeopt": {
+                "module": "pygsti.objectivefns.wildcardbudget",
+                "class": "PrimitiveOpsSingleScaleWildcardBudget",
+                "version": 0,
+                "wildcard_vector": [
+                    0.05078125
+                ],
+                "primitive_op_labels": [
+                    "Gxpi2:0",
+                    "Gypi2:0",
+                    "Gzpi2:0",
+                    "SPAM"
+                ],
+                "idle_name": null,
+                "reference_values": [
+                    0.020987278444324898,
+                    0.0207796207477866,
+                    0.0030159640876852275,
+                    0.04328332892308279
+                ],
+                "reference_name": "diamond distance"
+            }
+        },
+        "unmodeled_active_constraints": null
+    },
+    "num_iterations": 12,
+    "meta": {
+        "stdout": [
+            [
+                "WARNING",
+                3,
+                "\nWARNING: Treating result as *converged* after maximum iterations (100) were exceeded.\n"
+            ],
+            [
+                "WARNING",
+                3,
+                "\nWARNING: Treating result as *converged* after maximum iterations (100) were exceeded.\n"
+            ]
+        ]
+    },
+    "models": {
+        "target": null,
+        "seed": null,
+        "iteration 0 estimate": null,
+        "iteration 1 estimate": null,
+        "iteration 2 estimate": null,
+        "iteration 3 estimate": null,
+        "iteration 4 estimate": null,
+        "iteration 5 estimate": null,
+        "iteration 6 estimate": null,
+        "iteration 7 estimate": null,
+        "iteration 8 estimate": null,
+        "iteration 9 estimate": null,
+        "iteration 10 estimate": null,
+        "iteration 11 estimate": null,
+        "final iteration estimate": null,
+        "stdgaugeopt": null
+    },
+    "confidence_region_factories": [
+        [
+            [
+                "stdgaugeopt",
+                "final"
+            ],
+            null
+        ]
+    ]
+}
